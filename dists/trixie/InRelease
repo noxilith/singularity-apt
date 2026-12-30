@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: SingularitySYS
+Label: SingularitySYS
+Suite: stable
+Codename: trixie
+Date: Wed, 30 Dec 2026 17:35:11 UTC
+Architectures: amd64
+Components: main
+Description: Parallax, Sigma File Manager and Ski for SingularitySYS
+MD5Sum:
+ 9f68f5946dbb4c83ccd86e19305b9712 4310 main/binary-amd64/Packages
+ 2f62eecf6fceb39ed20847fecce21c1c 1990 main/binary-amd64/Packages.gz
+ e4fe2fc704c4afbdfc2eaa2513408e86 166 main/binary-amd64/Release
+SHA1:
+ 824ed1980b7f8983386bb969f02f9e03b241a376 4310 main/binary-amd64/Packages
+ d0ac7366e5767f91c2179df4b1ed8a057c1f037f 1990 main/binary-amd64/Packages.gz
+ 8298cdc060a037a6a6fa5d0d5f77ec656af46a21 166 main/binary-amd64/Release
+SHA256:
+ ccc374d0475c18cb7a957c7a53a29662a1674e68655d6c01aeef642d178c4f66 4310 main/binary-amd64/Packages
+ 68643f451860dafd576289253b52939b5ed531541206575da71ca68046f3c88c 1990 main/binary-amd64/Packages.gz
+ dea591b8e4b7d6d512ee685f6c56c903deb4bbe8e4f400d4b41b519575e66c3f 166 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSF0PJ5z7Ehxr7y2qrhvTfWQKj4aAUCazVAzwAKCRDhvTfWQKj4
+aKFuAP4xE52a+pG/Ovvk8hl9MgcwOUWGGesMq8QwcJbyAKymNQD8CdjQQlTYW2g6
+/sA+r8dtE5KJINt0hGm9OV0w7qtlwgk=
+=kv9I
+-----END PGP SIGNATURE-----

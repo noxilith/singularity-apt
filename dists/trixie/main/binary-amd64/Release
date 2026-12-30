@@ -1,0 +1,6 @@
+Archive: stable
+Component: main
+Origin: SingularitySYS
+Label: SingularitySYS
+Architecture: amd64
+Description: Parallax, Sigma File Manager and Ski for SingularitySYS

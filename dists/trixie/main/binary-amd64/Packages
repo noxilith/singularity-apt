@@ -1,0 +1,62 @@
+Package: parallax
+Version: 0.3.0
+Architecture: amd64
+Maintainer: noxilith <noreply@users.noreply.github.com>
+Installed-Size: 50860
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libcurl3t64-gnutls (>= 7.16.2), libdrm2 (>= 2.4.119), libegl1, libeis1 (>= 1.0.901), libevdev2 (>= 1.10.0), libffi8 (>= 3.4), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), libgbm1 (>= 21.1.0), libgcc-s1 (>= 4.3), libgles2, libglib2.0-0t64 (>= 2.80.0), libharfbuzz0b (>= 5.1.0), libical3t64 (>= 3.0.0), libjemalloc2 (>= 5.0.0), libjxl0.11 (>= 0.7.0), liblcms2-2 (>= 2.6), libliftoff0 (>= 0.4.1), libmd4c0 (>= 0.2.7), libmtdev1t64 (>= 1.1.0), libpam0g (>= 0.99.7.1), libpango-1.0-0 (>= 1.50.3), libpangocairo-1.0-0 (>= 1.14.0), libpangoft2-1.0-0 (>= 1.37.2), libpipewire-0.3-0t64 (>= 0.3.6), libpixman-1-0 (>= 0.44.0), libpng16-16t64 (>= 1.6.46), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libqalculate23 (>= 5.5.2), librsvg2-2 (>= 2.52.5), libsdbus-c++2 (>= 2.1.0), libseat1 (>= 0.5.0), libsecret-1-0 (>= 0.19.1), libsndfile1 (>= 1.0.20), libsodium23 (>= 1.0.14), libstdc++6 (>= 14), libtomlplusplus3t64 (>= 3.2.0), libudev1 (>= 183), libwacom9 (>= 2.13.0), libwayland-client0 (>= 1.23.0), libwayland-server0 (>= 1.23.0), libwebp7 (>= 1.5.0), libwebpdemux2 (>= 1.5.0), libwireplumber-0.5-0 (>= 0.4.81), libxcb-composite0, libxcb-errors0 (>= 1.0.1), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-randr0 (>= 1.3), libxcb-render0, libxcb-res0 (>= 1.10), libxcb-shape0, libxcb-xfixes0 (>= 1.15), libxcb1 (>= 1.6), libxml2 (>= 2.7.4), xkb-data, fontconfig, default-dbus-session-bus | dbus-session-bus, libpam-runtime
+Recommends: xwayland, pipewire, pipewire-pulse, wireplumber, foot, polkitd, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-desktop-portal-wlr, fonts-dejavu-core, fonts-noto-color-emoji, adwaita-icon-theme, librsvg2-common, libgl1-mesa-dri, libheif1, git, upower, power-profiles-daemon, sound-theme-freedesktop, gnome-keyring, dbus-user-session, wl-clipboard
+Homepage: https://github.com/noxilith/Parallax
+Priority: optional
+Section: utils
+Filename: pool/main/p/parallax/parallax_0.3.0_amd64.deb
+Size: 14288500
+SHA256: c7af8ad7feb1c44db148f6e25dd306181663c1d15b426ff2832d40bb5532205c
+SHA1: f8b497fe9c2770eb4876aede5ef59d6934213722
+MD5sum: 372e46e22189723bd92926f22adf09c8
+Description: Parallax desktop: Umbriel Wayland compositor and Noctalia shell
+ Parallax is the desktop of SingularitySYS: the Umbriel Wayland compositor
+ (built on wlroots) and the Noctalia desktop shell (bar, launcher, control
+ center, notifications, lock screen), with a floating window layout and
+ compositor settings in the shell. Both are forks of work by the Noctalia
+ project (MIT licence).
+ .
+ Installs to /opt/parallax together with the newer libraries it needs
+ (wlroots 0.20, wayland 1.24, wayland-protocols 1.47, libinput 1.29,
+ libxkbcommon 1.10, libdrm, libdisplay-info) and adds a "Parallax" Wayland
+ session (parallax-session) for greetd, gdm, sddm and other login managers.
+
+Package: sigma-file-manager
+Version: 2.4.0
+Architecture: amd64
+Installed-Size: 63142
+Maintainer: Aleksey Hoffman
+Depends: libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: utils
+Filename: pool/main/s/sigma-file-manager/sigma-file-manager_2.4.0_amd64.deb
+Size: 22344356
+SHA256: d0a8ebd0bd9df8f6b75d9c18a1bea60c86beb8d1a681d4ba134db617ecc1fb7d
+SHA1: b4f6f970227af0dc2c90796df107758505f16fe4
+MD5sum: 46d606f048a5bd82c8e6859ece6217cc
+Description: Sigma File Manager
+ (none)
+
+Package: ski
+Version: 0.7.18-1
+Architecture: amd64
+Homepage: https://github.com/ilyamiro/Ski
+Maintainer: ilyamiro
+Installed-Size: 36410
+Depends: libc6, libegl1, libgl1, libwayland-client0, libx11-6, libxcursor1, libxfixes3, libxi6, libxkbcommon-x11-0, libxkbcommon0, libxrandr2, xdg-utils
+Recommends: ffmpeg, p7zip-full, libarchive-tools, shared-mime-info, gvfs-backends, gvfs-fuse
+Priority: optional
+Section: utils
+Filename: pool/main/s/ski/ski_0.7.18-1_amd64.deb
+Size: 11076704
+SHA256: 744f265c5de7a731ca61d87557a73179ecfbe1c77962d19a173a8a067bb50b0a
+SHA1: f99106af8adb78a204b3f08fd067a404668142c6
+MD5sum: d1b069e8b7bc60acefe1c18e495fd4c1
+Description: A small, fast, keyboard-friendly file manager
+ A small, fast, keyboard-friendly file manager, which can also serve as the
+ system's file chooser dialog.
+
