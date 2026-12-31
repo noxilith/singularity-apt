@@ -1,0 +1,3 @@
+stable=trixie
+next=
+next_ready=no

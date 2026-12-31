@@ -1,18 +1,18 @@
 Package: parallax
-Version: 0.4.1
+Version: 0.4.2
 Architecture: amd64
 Maintainer: noxilith <noreply@users.noreply.github.com>
-Installed-Size: 56652
+Installed-Size: 56668
 Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libcurl3t64-gnutls (>= 7.16.2), libdrm2 (>= 2.4.119), libegl1, libeis1 (>= 1.0.901), libevdev2 (>= 1.10.0), libffi8 (>= 3.4), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), libgbm1 (>= 21.1.0), libgcc-s1 (>= 4.3), libgles2, libglib2.0-0t64 (>= 2.80.0), libharfbuzz0b (>= 5.1.0), libical3t64 (>= 3.0.0), libjemalloc2 (>= 5.0.0), libjxl0.11 (>= 0.7.0), liblcms2-2 (>= 2.6), libliftoff0 (>= 0.4.1), libmd4c0 (>= 0.2.7), libmtdev1t64 (>= 1.1.0), libpam0g (>= 0.99.7.1), libpango-1.0-0 (>= 1.50.3), libpangocairo-1.0-0 (>= 1.14.0), libpangoft2-1.0-0 (>= 1.37.2), libpipewire-0.3-0t64 (>= 0.3.6), libpixman-1-0 (>= 0.44.0), libpng16-16t64 (>= 1.6.46), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libqalculate23 (>= 5.5.2), librsvg2-2 (>= 2.52.5), libsdbus-c++2 (>= 2.1.0), libseat1 (>= 0.5.0), libsecret-1-0 (>= 0.19.1), libsndfile1 (>= 1.0.20), libsodium23 (>= 1.0.14), libstdc++6 (>= 14), libtomlplusplus3t64 (>= 3.2.0), libudev1 (>= 183), libwacom9 (>= 2.13.0), libwayland-client0 (>= 1.23.0), libwayland-server0 (>= 1.23.0), libwebp7 (>= 1.5.0), libwebpdemux2 (>= 1.5.0), libwireplumber-0.5-0 (>= 0.4.81), libxcb-composite0, libxcb-errors0 (>= 1.0.1), libxcb-ewmh2 (>= 0.4.2), libxcb-icccm4 (>= 0.4.2), libxcb-randr0 (>= 1.3), libxcb-render0, libxcb-res0 (>= 1.10), libxcb-shape0, libxcb-xfixes0 (>= 1.15), libxcb1 (>= 1.6), libxml2 (>= 2.7.4), xkb-data, fontconfig, default-dbus-session-bus | dbus-session-bus, libpam-runtime
 Recommends: greetd, kitty, fprintd, libpam-fprintd, xwayland, pipewire, pipewire-pulse, wireplumber, foot, polkitd, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-desktop-portal-wlr, fonts-dejavu-core, fonts-noto-color-emoji, adwaita-icon-theme, librsvg2-common, libgl1-mesa-dri, libheif1, git, upower, power-profiles-daemon, sound-theme-freedesktop, gnome-keyring, dbus-user-session, wl-clipboard
 Homepage: https://github.com/noxilith/Parallax
 Priority: optional
 Section: utils
-Filename: pool/main/p/parallax/parallax_0.4.1_amd64.deb
-Size: 16324512
-SHA256: cdaa08c52f917a6dc17a02ab19af95b44a2f05513cda9a5c2aa3f788d53df3cc
-SHA1: dde19b22253eed68fc7cbd59f10411173bc23d4e
-MD5sum: fc9eeca9bf337c1ad2ea0d93706ab0e6
+Filename: pool/main/p/parallax/parallax_0.4.2_amd64.deb
+Size: 16322136
+SHA256: 171a565933189f9c2011795aac79be26d0cda686c7dbd33dd90770dd6e61588e
+SHA1: 81f971eb2f63f65b39ec92ae6c3845c2634f5e80
+MD5sum: 4390271119cae5490b3789714c6df0f6
 Description: Parallax desktop: Umbriel Wayland compositor and Noctalia shell
  Parallax is the desktop of SingularitySYS: the Umbriel Wayland compositor
  (built on wlroots) and the Noctalia desktop shell (bar, launcher, control
@@ -43,7 +43,7 @@ Description: Sigma File Manager
  (none)
 
 Package: singularity-autoupdate
-Version: 1.0.113
+Version: 1.0.114
 Architecture: amd64
 Maintainer: SingularitySYS <noreply@users.noreply.github.com>
 Installed-Size: 292
@@ -51,47 +51,47 @@ Depends: apt, systemd, libc6
 Replaces: unattended-upgrades
 Priority: optional
 Section: utils
-Filename: pool/main/s/singularity-autoupdate/singularity-autoupdate_1.0.113_amd64.deb
-Size: 127288
-SHA256: df14bae13279a05b46f4ed02ab2c64766ca5e4253b161fa0667255e0a14e368c
-SHA1: daea16e65972781e3a18c7efd94b611237cddb0b
-MD5sum: bb30d464fab7978a1305fdef26028584
+Filename: pool/main/s/singularity-autoupdate/singularity-autoupdate_1.0.114_amd64.deb
+Size: 127284
+SHA256: 9a87469bad927dedcbc87c7db543cd19f211d7aa36cfd03c7ed19641f48caa92
+SHA1: 358051507a750a5a806195a18ab120142d36b67a
+MD5sum: b27237995259110ea7b271544e72afd2
 Description: Install the security fixes of the Debian archive once a day
  A small program written in Blood that installs only the packages with a fix in a security suite, once a day from a systemd
  timer, and then exits. It uses no memory between runs and never restarts the computer.
 
 Package: singularitysys-base
-Version: 1.0.113
+Version: 1.0.114
 Architecture: all
 Maintainer: SingularitySYS <noreply@users.noreply.github.com>
-Installed-Size: 12308
+Installed-Size: 12324
 Depends: bash, systemd, nftables, kmod, plymouth, plymouth-themes
 Homepage: https://github.com/noxilith/SingularitySYS-V2
 Priority: optional
 Section: utils
-Filename: pool/main/s/singularitysys-base/singularitysys-base_1.0.113_all.deb
-Size: 3274860
-SHA256: 79609cf7dc816c818890938c892170c21f3aefba5f19902ce8a30d8ccab5236f
-SHA1: 8d9eed106eb132d61358db6e0359bbe95fefbf69
-MD5sum: afc7ee8986d75d3be6af2e61188cd965
+Filename: pool/main/s/singularitysys-base/singularitysys-base_1.0.114_all.deb
+Size: 3276168
+SHA256: c0560be0b1d8d6063a5fcf9c950787dddd1e900f6f6f21dc0aa50d448c7346c7
+SHA1: 030ae3bcf7d393bbd5322b186f71318b1252437c
+MD5sum: 7d56ba3e57fa6de292b8ee218149ea8d
 Description: SingularitySYS system files and settings
  The distribution's own files: apt sources and defaults, kernel and memory settings, firewall, hardening, USB automount,
  login screen and session setup, the boot-time and desktop helper scripts, shell defaults, fonts and wallpaper.
  Updated through apt like every other package.
 
 Package: singularitysys-desktop
-Version: 1.0.113
+Version: 1.0.114
 Architecture: all
 Maintainer: SingularitySYS <noreply@users.noreply.github.com>
-Depends: singularitysys-base (= 1.0.113), singularity-autoupdate, parallax, ski, accountsservice, adwaita-icon-theme, bash-completion, bluez, breeze-cursor-theme, btrfs-progs, ca-certificates, console-setup, cups, curl, dbus-user-session, dconf-gsettings-backend, dconf-service, ddcutil, debian-archive-keyring, earlyoom, fcitx5, fcitx5-chinese-addons, fcitx5-config-qt, fcitx5-frontend-gtk3, fcitx5-frontend-gtk4, fcitx5-frontend-qt6, fcitx5-hangul, fcitx5-m17n, fcitx5-mozc, file, fonts-jetbrains-mono, fonts-noto-cjk, fonts-noto-color-emoji, fonts-noto-core, fprintd, fwupd, gnome-keyring, gnome-text-editor, gpgv, greetd, gsettings-desktop-schemas, hicolor-icon-theme, ipp-usb, keyboard-configuration, kitty, labwc, less, libarchive-tools, libcairo2, libegl1, libeis1, libevdev2, libffi8, libgbm1, libgcc-s1, libgl1-mesa-dri, libgles2, libglib2.0-0t64, libjemalloc2, liblcms2-2, libliftoff0, libmtdev1t64, libpam-fprintd, libpango-1.0-0, libpangocairo-1.0-0, librsvg2-common, libseat1, libspa-0.2-bluetooth, libstdc++6, libtomlplusplus3t64, libudev1, libvulkan1, libwacom9, libxcb-composite0, libxcb-ewmh2, libxcb-icccm4, libxcb-randr0, libxcb-render0, libxcb-res0, libxcb-shape0, libxcb-xfixes0, libxcb1, locales, loupe, mesa-vulkan-drivers, micro, mpv, nano, network-manager, openssh-client, papers, pciutils, pipewire, pipewire-pulse, polkitd, shared-mime-info, sound-theme-freedesktop, sudo, systemd-sysv, systemd-zram-generator, thermald, udisks2, unzip, upower, usbutils, util-linux-extra, wget, wireplumber, wl-clipboard, wpasupplicant, xdg-desktop-portal-gtk, xdg-desktop-portal-wlr, xdg-user-dirs, xkb-data, xwayland, zip, zstd
+Depends: singularitysys-base (= 1.0.114), singularity-autoupdate, parallax, ski, accountsservice, adwaita-icon-theme, bash-completion, bluez, breeze-cursor-theme, btrfs-progs, ca-certificates, console-setup, cups, curl, dbus-user-session, dconf-gsettings-backend, dconf-service, ddcutil, debian-archive-keyring, earlyoom, fcitx5, fcitx5-chinese-addons, fcitx5-config-qt, fcitx5-frontend-gtk3, fcitx5-frontend-gtk4, fcitx5-frontend-qt6, fcitx5-hangul, fcitx5-m17n, fcitx5-mozc, file, fonts-jetbrains-mono, fonts-noto-cjk, fonts-noto-color-emoji, fonts-noto-core, fprintd, fwupd, gnome-keyring, gnome-text-editor, gpgv, greetd, gsettings-desktop-schemas, hicolor-icon-theme, ipp-usb, keyboard-configuration, kitty, labwc, less, libarchive-tools, libcairo2, libegl1, libeis1, libevdev2, libffi8, libgbm1, libgcc-s1, libgl1-mesa-dri, libgles2, libglib2.0-0t64, libjemalloc2, liblcms2-2, libliftoff0, libmtdev1t64, libpam-fprintd, libpango-1.0-0, libpangocairo-1.0-0, librsvg2-common, libseat1, libspa-0.2-bluetooth, libstdc++6, libtomlplusplus3t64, libudev1, libvulkan1, libwacom9, libxcb-composite0, libxcb-ewmh2, libxcb-icccm4, libxcb-randr0, libxcb-render0, libxcb-res0, libxcb-shape0, libxcb-xfixes0, libxcb1, locales, loupe, mesa-vulkan-drivers, micro, mpv, nano, network-manager, openssh-client, papers, pciutils, pipewire, pipewire-pulse, polkitd, shared-mime-info, sound-theme-freedesktop, sudo, systemd-sysv, systemd-zram-generator, thermald, udisks2, unzip, upower, usbutils, util-linux-extra, wget, wireplumber, wl-clipboard, wpasupplicant, xdg-desktop-portal-gtk, xdg-desktop-portal-wlr, xdg-user-dirs, xkb-data, xwayland, zip, zstd
 Homepage: https://github.com/noxilith/SingularitySYS-V2
 Priority: optional
 Section: utils
-Filename: pool/main/s/singularitysys-desktop/singularitysys-desktop_1.0.113_all.deb
+Filename: pool/main/s/singularitysys-desktop/singularitysys-desktop_1.0.114_all.deb
 Size: 1672
-SHA256: 881e2aad4b70e7cdf597d50fb06fcdd4f7227815ad10c5c4c34fa13cee3fb9f5
-SHA1: b42d4fb6c10041d0b7e5b8ea605705388eb9cd70
-MD5sum: 488a582fd74981843d33b1308a8bf2f1
+SHA256: 59eeed9dddeed07ff80eebb93f49d821548ff0423c82a19a056ef525c71cf243
+SHA1: 42c28eb8179e0cfc751ab66ce38d456dd0028e4f
+MD5sum: 5c941d0515ee5caa4b8ebf4b7fd8d50d
 Description: SingularitySYS default desktop
  Depends on everything the SingularitySYS desktop installs by default: Parallax, the file manager, the terminal, viewers,
  input methods and fonts. A change to this list reaches installed systems with the next apt upgrade.
