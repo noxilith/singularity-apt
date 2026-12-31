@@ -42,21 +42,57 @@ MD5sum: 46d606f048a5bd82c8e6859ece6217cc
 Description: Sigma File Manager
  (none)
 
+Package: singularitysys-base
+Version: 1.0.104
+Architecture: all
+Maintainer: SingularitySYS <noreply@users.noreply.github.com>
+Installed-Size: 10380
+Depends: bash, systemd, nftables, kmod
+Homepage: https://github.com/noxilith/SingularitySYS-V2
+Priority: optional
+Section: utils
+Filename: pool/main/s/singularitysys-base/singularitysys-base_1.0.104_all.deb
+Size: 1618636
+SHA256: b90df9e41516b4954b268ff3e3975ffb608b608e40cfe7502f40eeec1cdc3e51
+SHA1: 6b0b45ecfe8d8990e83c72b6597c464c868ec446
+MD5sum: 6c84c20fd1669a1594977d513014af90
+Description: SingularitySYS system files and settings
+ The distribution's own files: apt sources and defaults, kernel and memory settings, firewall, hardening, USB automount,
+ login screen and session setup, the boot-time and desktop helper scripts, shell defaults, fonts and wallpaper.
+ Updated through apt like every other package.
+
+Package: singularitysys-desktop
+Version: 1.0.104
+Architecture: all
+Maintainer: SingularitySYS <noreply@users.noreply.github.com>
+Depends: singularitysys-base (= 1.0.104), parallax, ski, accountsservice, adwaita-icon-theme, bash-completion, bluez, breeze-cursor-theme, btrfs-progs, ca-certificates, console-setup, cups, curl, dbus-user-session, dconf-gsettings-backend, dconf-service, ddcutil, debian-archive-keyring, earlyoom, fcitx5, fcitx5-chinese-addons, fcitx5-config-qt, fcitx5-frontend-gtk3, fcitx5-frontend-gtk4, fcitx5-frontend-qt6, fcitx5-hangul, fcitx5-m17n, fcitx5-mozc, file, fonts-jetbrains-mono, fonts-noto-cjk, fonts-noto-color-emoji, fonts-noto-core, fprintd, fwupd, gnome-keyring, gnome-text-editor, gpgv, greetd, gsettings-desktop-schemas, hicolor-icon-theme, ipp-usb, keyboard-configuration, kitty, labwc, less, libarchive-tools, libcairo2, libegl1, libeis1, libevdev2, libffi8, libgbm1, libgcc-s1, libgl1-mesa-dri, libgles2, libglib2.0-0t64, libjemalloc2, liblcms2-2, libliftoff0, libmtdev1t64, libpam-fprintd, libpango-1.0-0, libpangocairo-1.0-0, librsvg2-common, libseat1, libspa-0.2-bluetooth, libstdc++6, libtomlplusplus3t64, libudev1, libvulkan1, libwacom9, libxcb-composite0, libxcb-ewmh2, libxcb-icccm4, libxcb-randr0, libxcb-render0, libxcb-res0, libxcb-shape0, libxcb-xfixes0, libxcb1, locales, loupe, mesa-vulkan-drivers, micro, mpv, nano, network-manager, openssh-client, papers, pciutils, pipewire, pipewire-pulse, polkitd, shared-mime-info, sound-theme-freedesktop, sudo, systemd-sysv, systemd-zram-generator, thermald, udisks2, unattended-upgrades, unzip, upower, usbutils, util-linux-extra, wget, wireplumber, wl-clipboard, wpasupplicant, xdg-desktop-portal-gtk, xdg-desktop-portal-wlr, xdg-user-dirs, xkb-data, xwayland, zip, zstd
+Homepage: https://github.com/noxilith/SingularitySYS-V2
+Priority: optional
+Section: utils
+Filename: pool/main/s/singularitysys-desktop/singularitysys-desktop_1.0.104_all.deb
+Size: 1676
+SHA256: 930cc77421ad34961695085cb057acc916aba4e9241bb1cf7873124fa0e9392e
+SHA1: 46d349357ba096a94409e9457bf6b11b017cf38d
+MD5sum: 1fe7fd62cff35d92f231f9629a6650b3
+Description: SingularitySYS default desktop
+ Depends on everything the SingularitySYS desktop installs by default: Parallax, the file manager, the terminal, viewers,
+ input methods and fonts. A change to this list reaches installed systems with the next apt upgrade.
+
 Package: ski
-Version: 0.7.18-1
+Version: 0.8.0-1
 Architecture: amd64
 Homepage: https://github.com/ilyamiro/Ski
 Maintainer: ilyamiro
-Installed-Size: 36410
+Installed-Size: 36500
 Depends: libc6, libegl1, libgl1, libwayland-client0, libx11-6, libxcursor1, libxfixes3, libxi6, libxkbcommon-x11-0, libxkbcommon0, libxrandr2, xdg-utils
 Recommends: ffmpeg, p7zip-full, libarchive-tools, shared-mime-info, gvfs-backends, gvfs-fuse
 Priority: optional
 Section: utils
-Filename: pool/main/s/ski/ski_0.7.18-1_amd64.deb
-Size: 11076704
-SHA256: 744f265c5de7a731ca61d87557a73179ecfbe1c77962d19a173a8a067bb50b0a
-SHA1: f99106af8adb78a204b3f08fd067a404668142c6
-MD5sum: d1b069e8b7bc60acefe1c18e495fd4c1
+Filename: pool/main/s/ski/ski_0.8.0-1_amd64.deb
+Size: 11138784
+SHA256: 524fba638ed6dbacebb82b5785f24407db04d47e887904bfe1f086253349a5ba
+SHA1: 51a4ac855a55345b1fd416a48ad314a12e82630d
+MD5sum: 32b0ef7d2d4bdac4b5738710b70cc400
 Description: A small, fast, keyboard-friendly file manager
  A small, fast, keyboard-friendly file manager, which can also serve as the
  system's file chooser dialog.
