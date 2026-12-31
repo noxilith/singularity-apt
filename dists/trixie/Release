@@ -2,19 +2,19 @@ Origin: SingularitySYS
 Label: SingularitySYS
 Suite: stable
 Codename: trixie
-Date: Thu, 31 Dec 2026 20:29:11 UTC
+Date: Thu, 31 Dec 2026 20:54:21 UTC
 Architectures: amd64
 Components: main
 Description: Parallax, Sigma File Manager and Ski for SingularitySYS
 MD5Sum:
- 2da1e81d70d1942af25db8281fad9b5f 7704 main/binary-amd64/Packages
- 81c889860191a16bf14e324f5b9ed6b3 3184 main/binary-amd64/Packages.gz
+ 152d0712a46b4fa95d9327a8d4374e52 7704 main/binary-amd64/Packages
+ d5b51955571f52fd6a35716e3933fff3 3186 main/binary-amd64/Packages.gz
  e4fe2fc704c4afbdfc2eaa2513408e86 166 main/binary-amd64/Release
 SHA1:
- eba8ec3a09e93c2d223d90804bea138a0f2a75d1 7704 main/binary-amd64/Packages
- 9fa8ea21c202fea9f386fe9352cd1cead49c5cad 3184 main/binary-amd64/Packages.gz
+ d3fa0a72d8a498b62600e3d7557f03537b2fb5dc 7704 main/binary-amd64/Packages
+ 0c58d95d6e33a39fee6c61a944d3c9da447f9ced 3186 main/binary-amd64/Packages.gz
  8298cdc060a037a6a6fa5d0d5f77ec656af46a21 166 main/binary-amd64/Release
 SHA256:
- a41e78b3a562710985e0131c2fb43e3e9406173541b211db7ea59a30d2f35225 7704 main/binary-amd64/Packages
- 70415ba25d85837db84e0a66c5289860b74a1f1507347a3d3a7fb4c1b0890ad1 3184 main/binary-amd64/Packages.gz
+ f620be54787d2d81c62cb084ccbdc3953afb54900a795a8f75671d4f12c16d31 7704 main/binary-amd64/Packages
+ cbe02f26220ef16b70728a3cd7525c77891b367d4af04213e725160b0041e151 3186 main/binary-amd64/Packages.gz
  dea591b8e4b7d6d512ee685f6c56c903deb4bbe8e4f400d4b41b519575e66c3f 166 main/binary-amd64/Release
