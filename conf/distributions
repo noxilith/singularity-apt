@@ -4,6 +4,6 @@ Codename: trixie
 Suite: stable
 Architectures: amd64
 Components: main
-Description: Parallax, Sigma File Manager and Ski for SingularitySYS
-SignWith: 85D0F279CFB121C6BEF2DAAAE1BD37D640A8F868
+Description: Parallax, Sigma File Manager, Ski and Discord for SingularitySYS
+SignWith: C705DF0CFC38B51EE7C540ED73CF4D0CB83FAFC0
 

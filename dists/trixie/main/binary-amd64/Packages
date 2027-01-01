@@ -1,3 +1,22 @@
+Package: discord
+Version: 1.0.177
+Depends: libc6, libasound2, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libatomic1, libcairo2, libdbus-1-3, libexpat1, libgbm1, libglib2.0-0, libgtk-3-0, libnotify4, libnspr4, libnss3, libpango-1.0-0, libstdc++6, libudev1, libx11-6, libxcb1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxkbcommon0, libxrandr2
+Recommends: libunity9, libva2, libpipewire-0.3-0, libxkbcommon-x11-0
+Homepage: https://discord.com
+Architecture: amd64
+Installed-Size: 9912
+Maintainer: Discord Maintainer Team <noreply@discord.com>
+Priority: optional
+Section: utils
+Filename: pool/main/d/discord/discord_1.0.177_amd64.deb
+Size: 4646180
+SHA256: fa63dab2d34a6c45060930816adb97d32d224f6d02c0e3900231fa6352b60e71
+SHA1: 52c38afe14a48d9cc7aa3a3b39871ebca2aa5bae
+MD5sum: 46bbb1b808a8e2aa867c0f239d86611e
+Description: Chat for Communities and Friends
+ Discord is the easiest way to communicate over voice, video, and text. Chat,
+ hang out, and stay close with your friends and communities.
+
 Package: parallax
 Version: 0.4.2
 Architecture: amd64
@@ -52,10 +71,10 @@ Replaces: unattended-upgrades
 Priority: optional
 Section: utils
 Filename: pool/main/s/singularity-autoupdate/singularity-autoupdate_1.0.124_amd64.deb
-Size: 127356
-SHA256: fc4cec5e6761c6c6bf834e554c4d0bdd28eb41685b01e679eb5ebc20c18e3de7
-SHA1: 13d4709b582ff375e863256dd1ff06bf8fdbd0e7
-MD5sum: 5d03a64a7a8933bfd4bc183e1b72cca7
+Size: 127284
+SHA256: 49223265bc88081bcd686b2103b7f591e7963b2b3e9fb22e9a10bfa4ba3ead4c
+SHA1: 909dd73161b1a33477c4eb76696f47464ae27a37
+MD5sum: 7c6b089d3dd051ef62552d2b9cf127c0
 Description: Install the security fixes of the Debian archive once a day
  A small program written in Blood that installs only the packages with a fix in a security suite, once a day from a systemd
  timer, and then exits. It uses no memory between runs and never restarts the computer.
@@ -70,10 +89,10 @@ Homepage: https://github.com/noxilith/SingularitySYS-V2
 Priority: optional
 Section: utils
 Filename: pool/main/s/singularitysys-base/singularitysys-base_1.0.124_all.deb
-Size: 3278784
-SHA256: 039986870e72d0ef7e8539347eaadf40321d9de8fdd25a5b683ff39b782259c5
-SHA1: 9009cc71d8c8583502430cdd1239af09d78e11ac
-MD5sum: b6a880465ee78a02d5f7cfcd3254325c
+Size: 3279688
+SHA256: 7c8652d3a071352d3beed53e49087582ba8fbaf1d72d7f89c35c56e8ac139907
+SHA1: a60937357ee8779937907754ae29cc9a695b7cac
+MD5sum: 569afc1bbc06316b18100ee802056724
 Description: SingularitySYS system files and settings
  The distribution's own files: apt sources and defaults, kernel and memory settings, firewall, hardening, USB automount,
  login screen and session setup, the boot-time and desktop helper scripts, shell defaults, fonts and wallpaper.
@@ -89,28 +108,28 @@ Priority: optional
 Section: utils
 Filename: pool/main/s/singularitysys-desktop/singularitysys-desktop_1.0.124_all.deb
 Size: 1676
-SHA256: 5c922496041ae1e5c69f016b7c121deaee3341b86391de88125586bd5eed1e55
-SHA1: a7b4fa19bfcb29a4bb39a39ab10c6e544c2aae5e
-MD5sum: b8e9d600f2b84ad633fbba70dddcc7f3
+SHA256: d8433798b46fb16d692c9c1865e9bf0c7cfc0398370287b9dea2704eba0c39a0
+SHA1: c7c1ae6b5100ad315862cbf80ba02c78539e0722
+MD5sum: 21cf0673557fe2afe97b56ae2f2271a9
 Description: SingularitySYS default desktop
  Depends on everything the SingularitySYS desktop installs by default: Parallax, the file manager, the terminal, viewers,
  input methods and fonts. A change to this list reaches installed systems with the next apt upgrade.
 
 Package: ski
-Version: 0.8.0-1
+Version: 0.8.1-1
 Architecture: amd64
 Homepage: https://github.com/ilyamiro/Ski
 Maintainer: ilyamiro
-Installed-Size: 36500
+Installed-Size: 41783
 Depends: libc6, libegl1, libgl1, libwayland-client0, libx11-6, libxcursor1, libxfixes3, libxi6, libxkbcommon-x11-0, libxkbcommon0, libxrandr2, xdg-utils
 Recommends: ffmpeg, p7zip-full, libarchive-tools, shared-mime-info, gvfs-backends, gvfs-fuse
 Priority: optional
 Section: utils
-Filename: pool/main/s/ski/ski_0.8.0-1_amd64.deb
-Size: 11138784
-SHA256: 524fba638ed6dbacebb82b5785f24407db04d47e887904bfe1f086253349a5ba
-SHA1: 51a4ac855a55345b1fd416a48ad314a12e82630d
-MD5sum: 32b0ef7d2d4bdac4b5738710b70cc400
+Filename: pool/main/s/ski/ski_0.8.1-1_amd64.deb
+Size: 12405360
+SHA256: 03b2125c12c2c80ae994e130a9cd4bc54307bd7404eaae63740d9c4c75fd7ee0
+SHA1: 21acd223bf1bd7ef07d97a14e7753e4453e1c11b
+MD5sum: 2d395b8a27bdf1b3cf5df25f4ef4498a
 Description: A small, fast, keyboard-friendly file manager
  A small, fast, keyboard-friendly file manager, which can also serve as the
  system's file chooser dialog.
