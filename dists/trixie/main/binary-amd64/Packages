@@ -43,7 +43,7 @@ Description: Sigma File Manager
  (none)
 
 Package: singularity-autoupdate
-Version: 1.0.114
+Version: 1.0.116
 Architecture: amd64
 Maintainer: SingularitySYS <noreply@users.noreply.github.com>
 Installed-Size: 292
@@ -51,47 +51,47 @@ Depends: apt, systemd, libc6
 Replaces: unattended-upgrades
 Priority: optional
 Section: utils
-Filename: pool/main/s/singularity-autoupdate/singularity-autoupdate_1.0.114_amd64.deb
-Size: 127284
-SHA256: 9a87469bad927dedcbc87c7db543cd19f211d7aa36cfd03c7ed19641f48caa92
-SHA1: 358051507a750a5a806195a18ab120142d36b67a
-MD5sum: b27237995259110ea7b271544e72afd2
+Filename: pool/main/s/singularity-autoupdate/singularity-autoupdate_1.0.116_amd64.deb
+Size: 127356
+SHA256: 2f957a9b2503c361b1daa1da8750e47f05e0a08e782b46cc5c859104e807a2e4
+SHA1: 3f67cb7d482af146b6e9d05ca2d0b4caa1be8ecf
+MD5sum: 6eca2351dccdba4d65bf76116c0e45c4
 Description: Install the security fixes of the Debian archive once a day
  A small program written in Blood that installs only the packages with a fix in a security suite, once a day from a systemd
  timer, and then exits. It uses no memory between runs and never restarts the computer.
 
 Package: singularitysys-base
-Version: 1.0.114
+Version: 1.0.116
 Architecture: all
 Maintainer: SingularitySYS <noreply@users.noreply.github.com>
-Installed-Size: 12324
+Installed-Size: 12328
 Depends: bash, systemd, nftables, kmod, plymouth, plymouth-themes
 Homepage: https://github.com/noxilith/SingularitySYS-V2
 Priority: optional
 Section: utils
-Filename: pool/main/s/singularitysys-base/singularitysys-base_1.0.114_all.deb
-Size: 3276168
-SHA256: c0560be0b1d8d6063a5fcf9c950787dddd1e900f6f6f21dc0aa50d448c7346c7
-SHA1: 030ae3bcf7d393bbd5322b186f71318b1252437c
-MD5sum: 7d56ba3e57fa6de292b8ee218149ea8d
+Filename: pool/main/s/singularitysys-base/singularitysys-base_1.0.116_all.deb
+Size: 3276816
+SHA256: cbd0e6d629bc75e5f1511bdf389f6097c1c328b293977667d877592968652e5b
+SHA1: c31b171a5c6175b5ae728d7f8289e17d4c53e309
+MD5sum: eb2340bf526c817bff2a367e0430221d
 Description: SingularitySYS system files and settings
  The distribution's own files: apt sources and defaults, kernel and memory settings, firewall, hardening, USB automount,
  login screen and session setup, the boot-time and desktop helper scripts, shell defaults, fonts and wallpaper.
  Updated through apt like every other package.
 
 Package: singularitysys-desktop
-Version: 1.0.114
+Version: 1.0.116
 Architecture: all
 Maintainer: SingularitySYS <noreply@users.noreply.github.com>
-Depends: singularitysys-base (= 1.0.114), singularity-autoupdate, parallax, ski, accountsservice, adwaita-icon-theme, bash-completion, bluez, breeze-cursor-theme, btrfs-progs, ca-certificates, console-setup, cups, curl, dbus-user-session, dconf-gsettings-backend, dconf-service, ddcutil, debian-archive-keyring, earlyoom, fcitx5, fcitx5-chinese-addons, fcitx5-config-qt, fcitx5-frontend-gtk3, fcitx5-frontend-gtk4, fcitx5-frontend-qt6, fcitx5-hangul, fcitx5-m17n, fcitx5-mozc, file, fonts-jetbrains-mono, fonts-noto-cjk, fonts-noto-color-emoji, fonts-noto-core, fprintd, fwupd, gnome-keyring, gnome-text-editor, gpgv, greetd, gsettings-desktop-schemas, hicolor-icon-theme, ipp-usb, keyboard-configuration, kitty, labwc, less, libarchive-tools, libcairo2, libegl1, libeis1, libevdev2, libffi8, libgbm1, libgcc-s1, libgl1-mesa-dri, libgles2, libglib2.0-0t64, libjemalloc2, liblcms2-2, libliftoff0, libmtdev1t64, libpam-fprintd, libpango-1.0-0, libpangocairo-1.0-0, librsvg2-common, libseat1, libspa-0.2-bluetooth, libstdc++6, libtomlplusplus3t64, libudev1, libvulkan1, libwacom9, libxcb-composite0, libxcb-ewmh2, libxcb-icccm4, libxcb-randr0, libxcb-render0, libxcb-res0, libxcb-shape0, libxcb-xfixes0, libxcb1, locales, loupe, mesa-vulkan-drivers, micro, mpv, nano, network-manager, openssh-client, papers, pciutils, pipewire, pipewire-pulse, polkitd, shared-mime-info, sound-theme-freedesktop, sudo, systemd-sysv, systemd-zram-generator, thermald, udisks2, unzip, upower, usbutils, util-linux-extra, wget, wireplumber, wl-clipboard, wpasupplicant, xdg-desktop-portal-gtk, xdg-desktop-portal-wlr, xdg-user-dirs, xkb-data, xwayland, zip, zstd
+Depends: singularitysys-base (= 1.0.116), singularity-autoupdate, parallax, ski, accountsservice, adwaita-icon-theme, bash-completion, bluez, breeze-cursor-theme, btrfs-progs, ca-certificates, console-setup, cups, curl, dbus-user-session, dconf-gsettings-backend, dconf-service, ddcutil, debian-archive-keyring, earlyoom, fcitx5, fcitx5-chinese-addons, fcitx5-config-qt, fcitx5-frontend-gtk3, fcitx5-frontend-gtk4, fcitx5-frontend-qt6, fcitx5-hangul, fcitx5-m17n, fcitx5-mozc, file, fish, fonts-jetbrains-mono, fonts-noto-cjk, fonts-noto-color-emoji, fonts-noto-core, fprintd, fwupd, gnome-keyring, gnome-text-editor, gpgv, greetd, gsettings-desktop-schemas, hicolor-icon-theme, ipp-usb, keyboard-configuration, kitty, labwc, less, libarchive-tools, libcairo2, libegl1, libeis1, libevdev2, libffi8, libgbm1, libgcc-s1, libgl1-mesa-dri, libgles2, libglib2.0-0t64, libjemalloc2, liblcms2-2, libliftoff0, libmtdev1t64, libpam-fprintd, libpango-1.0-0, libpangocairo-1.0-0, librsvg2-common, libseat1, libspa-0.2-bluetooth, libstdc++6, libtomlplusplus3t64, libudev1, libvulkan1, libwacom9, libxcb-composite0, libxcb-ewmh2, libxcb-icccm4, libxcb-randr0, libxcb-render0, libxcb-res0, libxcb-shape0, libxcb-xfixes0, libxcb1, locales, loupe, mesa-vulkan-drivers, micro, mpv, nano, network-manager, openssh-client, papers, pciutils, pipewire, pipewire-pulse, polkitd, shared-mime-info, sound-theme-freedesktop, sudo, systemd-sysv, systemd-zram-generator, thermald, udisks2, unzip, upower, usbutils, util-linux-extra, wget, wireplumber, wl-clipboard, wpasupplicant, xdg-desktop-portal-gtk, xdg-desktop-portal-wlr, xdg-user-dirs, xkb-data, xwayland, zip, zstd
 Homepage: https://github.com/noxilith/SingularitySYS-V2
 Priority: optional
 Section: utils
-Filename: pool/main/s/singularitysys-desktop/singularitysys-desktop_1.0.114_all.deb
-Size: 1672
-SHA256: 59eeed9dddeed07ff80eebb93f49d821548ff0423c82a19a056ef525c71cf243
-SHA1: 42c28eb8179e0cfc751ab66ce38d456dd0028e4f
-MD5sum: 5c941d0515ee5caa4b8ebf4b7fd8d50d
+Filename: pool/main/s/singularitysys-desktop/singularitysys-desktop_1.0.116_all.deb
+Size: 1676
+SHA256: fc1848d788428fc9e2eccca41d84834ffd604527721f6e8deb872d810ad32d38
+SHA1: 4463e5ad637ed446af955537a8e2c48c629090da
+MD5sum: 672a0682f04799d7a348f84d57e6e850
 Description: SingularitySYS default desktop
  Depends on everything the SingularitySYS desktop installs by default: Parallax, the file manager, the terminal, viewers,
  input methods and fonts. A change to this list reaches installed systems with the next apt upgrade.
